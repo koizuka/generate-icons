@@ -5,8 +5,8 @@ name: Dependabot auto-merge
 # semver-major updates, plus test-only dependencies (image-size, pngjs) and
 # GitHub Actions updates. These are fully verified by CI; runtime
 # dependencies (resvg, png-to-ico, commander, ...) stay manual.
-# Any semver-patch update is also auto-merged, whatever the dependency
-# (CI still has to pass).
+# Exception to the rules above: any semver-patch update is auto-merged,
+# whatever the dependency (CI still has to pass).
 # The PR is merged only after the required status checks pass.
 #
 # Auto-merge is enabled with a GitHub App installation token instead of
