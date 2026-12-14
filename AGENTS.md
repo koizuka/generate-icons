@@ -91,4 +91,5 @@ Test data is stored in `test-data/` directory.
 
 - Dependabot runs daily for npm and weekly for GitHub Actions, with a 7-day cooldown.
 - `.github/workflows/dependabot-auto-merge.yml` enables auto-merge (squash) on Dependabot PRs that only update build-time tooling (`typescript`, `@types/*`, `@biomejs/*`, `vitest`, etc.), **except semver-major updates**; the PR merges once the required `test` check passes. Nothing is published to npm until a GitHub Release is created.
-- Runtime dependencies (`@resvg/resvg-js`, `png-to-ico`, `commander`), other devDependencies, grouped PRs containing any of them, and semver-major updates are reviewed and merged manually.
+- Semver-patch updates of any dependency (including runtime ones) are also auto-merged.
+- Minor updates of runtime dependencies (`@resvg/resvg-js`, `png-to-ico`, `commander`) and other devDependencies, grouped PRs containing any of them, and semver-major updates are reviewed and merged manually.
